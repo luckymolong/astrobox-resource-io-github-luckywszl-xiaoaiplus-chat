@@ -36,13 +36,13 @@
       "version": "3.3.2",
       "file_name": "downloads/io.github.luckywszl.xiaoaiplus.chat.release.3.3.2.rpk",
       "versionCode": 12,
-      "sha256": "5ac9a95e0c47ebba0fcfc280dd0315e6631a8ba8f4298f826cc6885f5c9175f8"
+      "sha256": "545b2d91c684a97e0d4125ab08318d161ec49cc2ac455be7f2cecd3f7532a4b3"
     }
   },
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
     "resourceCryptoV2": {
-      "xmb10p": "5ac9a95e0c47ebba0fcfc280dd0315e6631a8ba8f4298f826cc6885f5c9175f8"
+      "xmb10p": "545b2d91c684a97e0d4125ab08318d161ec49cc2ac455be7f2cecd3f7532a4b3"
     }
   }
 }
