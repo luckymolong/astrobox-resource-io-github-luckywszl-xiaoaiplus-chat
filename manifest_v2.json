@@ -33,16 +33,16 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "3.3.2",
-      "file_name": "downloads/io.github.luckywszl.xiaoaiplus.chat.release.3.3.2.rpk",
-      "versionCode": 12,
-      "sha256": "bf1bb59f014f693339210f6f5f95fa2a0a99cc0eeccd2f60c6c14d55307c730d"
+      "version": "3.3.3",
+      "file_name": "downloads/io.github.luckywszl.xiaoaiplus.chat.release.3.3.3.rpk",
+      "versionCode": 13,
+      "sha256": "004f33a35d7fec4b40ac0721ccde60b55fb90f124f271db9b6b01c56dcb073c6"
     }
   },
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
     "resourceCryptoV2": {
-      "xmb10p": "bf1bb59f014f693339210f6f5f95fa2a0a99cc0eeccd2f60c6c14d55307c730d"
+      "xmb10p": "004f33a35d7fec4b40ac0721ccde60b55fb90f124f271db9b6b01c56dcb073c6"
     }
   }
 }
